@@ -1,129 +1,63 @@
-# Atelier Textile Premium
+# Atelier Textile Premium - Thème WordPress
 
-Site e-commerce premium pour une activité de flocage personnalisé et impression DTF.
+Thème WordPress portable créé à partir d'un site statique HTML/CSS/JS.
+Le contenu est géré via l'admin WordPress (pages), le design via le CSS du thème.
 
-## Structure du Projet
+## Structure du Thème
 
 ```
-site-flocage/
-├── index.html          # Page unique complète
+site-flocage-wordpress/
+├── style.css           # Header du thème WordPress
+├── functions.php       # Configuration du thème, enqueue scripts
+├── header.php          # En-tête (DOCTYPE, head, navigation)
+├── footer.php          # Pied de page (footer, scripts)
+├── index.php           # Template principal (fallback)
+├── front-page.php      # Page d'accueil (affiche une page WordPress)
+├── page.php            # Template des pages standards
+├── sample-content.html # Contenu d'exemple pour la page d'accueil
 ├── css/
-│   └── styles.css      # Design system + styles
-├── js/
-│   └── main.js         # Interactions vanilla JS
-└── README.md           # Ce fichier
+│   └── styles.css      # Design system complet
+└── js/
+    └── main.js         # Interactions JavaScript
 ```
 
-## Design Choices
+## Installation
 
-### Palette de Couleurs
-- **Charcoal (#1a1a1a)** : Élégance, professionnalisme, contraste fort
-- **Cream (#f5f1e8)** : Chaleur, douceur, approche humaine
-- **Terracotta (#c15f3c)** : Audace, énergie créative, CTA
-- **Gold (#c9a86a)** : Premium, sophistication
+### Option 1 : Installation manuelle (recommandé en local)
 
-### Typographies
-- **Playfair Display** : Titres élégants, intemporels, artisanaux
-- **Inter** : Corps de texte lisible, moderne, neutre
+1. ** Compressez le dossier** `site-flocage-wordpress` en ZIP
+2. Dans WordPress admin : **Apparence > Thèmes > Ajouter > Téléverser un thème**
+3. Sélectionnez le fichier ZIP et installez
+4. Activez le thème **Atelier Textile Premium**
 
-### Structure
-1. **Hero** : Message percutant + CTA double + stats sociales
-2. **Valeurs** : 3 piliers rassurants (qualité, rapidité, garantie)
-3. **Services** : Flocage vs DTF, comparaison claire
-4. **Processus** : 4 étapes simples et rassurantes
-5. **Galerie** : Portfolio visuel avec hover effects
-6. **Témoignages** : Preuve sociale authentique
-7. **CTA Final** : Formulaire de conversion optimisé
-8. **Footer** : Complet avec liens légaux et réseaux
+### Option 2 : Installation via FTP
 
-## Technologies
+1. Copiez le dossier `site-flocage-wordpress` dans `wp-content/themes/`
+2. Dans WordPress admin : **Apparence > Thèmes**
+3. Activez **Atelier Textile Premium**
 
-- HTML5 sémantique
-- CSS3 moderne (Grid, Flexbox, Custom Properties, clamp())
-- JavaScript vanilla (ES6+, Intersection Observer API)
-- Google Fonts (Playfair Display + Inter)
-- Images Unsplash (lazy loading natif)
+## Configuration de la Page d'Accueil
 
-## Performance
-
-- ✅ Lazy loading images natives
-- ✅ Pas de dépendances JS externes
-- ✅ CSS optimisé avec variables
-- ✅ Fonts avec preconnect
-- ✅ Intersection Observer pour animations au scroll
-- ✅ Passif event listeners
-
-## Accessibilité (WCAG AA)
-
-- ✅ Skip to content link
-- ✅ ARIA labels sur tous les éléments interactifs
-- ✅ Navigation clavier complète
-- ✅ Contraste couleurs conforme
-- ✅ Focus visible styles
-- ✅ Semantic HTML5
-- ✅ Reduced motion support
-
-## SEO
-
-- ✅ Meta description et keywords
-- ✅ Open Graph tags
-- ✅ Twitter Card
-- ✅ Canonical URL
-- ✅ JSON-LD LocalBusiness structured data
-- ✅ Semantic HTML5 (header, nav, main, section, footer)
-- ✅ Alt text sur toutes les images
-
-## Déploiement
-
-### Vercel (Recommandé)
-
-```bash
-# Installer Vercel CLI
-npm i -g vercel
-
-# Depuis le dossier du projet
-vercel
-
-# Suivre les instructions interactives
-```
-
-Ou glissez-déposez le dossier sur [vercel.com](https://vercel.com)
-
-### Netlify
-
-```bash
-# Installer Netlify CLI
-npm i -g netlify-cli
-
-# Depuis le dossier du projet
-netlify deploy --prod
-```
-
-Ou glissez-déposez le dossier sur [netlify.com](https://www.netlify.com)
-
-### GitHub Pages
-
-1. Poussez le code sur un repository GitHub
-2. Allez dans Settings > Pages
-3. Sélectionnez la branche `main` et le dossier `/ (root)`
-4. Cliquez Save
-
-Votre site sera disponible sur `https://[username].github.io/[repo-name]`
+1. Allez dans **Pages > Ajouter une page**
+2. Titre : "Accueil"
+3. Dans l'éditeur, passez en mode **Texte** (ou Code)
+4. Copiez-collez le contenu de `sample-content.html`
+5. Publiez la page
+6. Allez dans **Réglages > Lecture**
+7. Sélectionnez **Une page statique** → Choisissez "Accueil"
+8. Sauvegardez
 
 ## Personnalisation
 
-### Remplacer les Images
+### Modifier les Textes
 
-Les images Unsplash sont des placeholders. Remplacez-les par :
-1. Vos propres photos de produits
-2. Des images de vos créations clients
-3. Des photos de votre atelier
-
-Mettez à jour les URLs dans `index.html` aux lignes des balises `<img>`.
+Tous les textes sont modifiables dans :
+- **Pages** : pour le contenu principal
+- **Apparence > Personnaliser** : pour les informations de contact (téléphone, email, adresse)
 
 ### Modifier les Couleurs
 
-Éditez les variables CSS dans `css/styles.css` section `:root` :
+Éditez `css/styles.css`, section `:root` :
 
 ```css
 :root {
@@ -133,39 +67,21 @@ Mettez à jour les URLs dans `index.html` aux lignes des balises `<img>`.
 }
 ```
 
-### Modifier les Textes
+### Modifier le Menu
 
-Tout le contenu est en français dans `index.html`. Modifiez directement :
-- Les titres et sous-titres
-- Les descriptions de services
-- Les témoignages
-- Les informations de contact
+Allez dans **Apparence > Menus** pour créer et assigner le menu principal.
 
-### Configurer le Formulaire
+## Portabilité
 
-Le formulaire CTA est actuellement en mode démo. Pour le connecter :
+✅ **Contenu 100% portable** :
+- Vos pages WordPress restent en base de données
+- Si vous changez de thème, votre contenu est préservé
+- Seule l'apparence visuelle change
 
-1. **Formspree** (gratuit) :Créez un formulaire sur formspree.io et mettez à jour l'action :
-   ```html
-   <form action="https://formspree.io/votre-id" method="POST">
-   ```
-
-2. **Netlify Forms** : Ajoutez `netlify` dans le tag form
-3. **Votre backend** : Pointez vers votre endpoint API
-
-## Améliorations Futures
-
-- [ ] Intégration panier e-commerce (Shopify, WooCommerce)
-- [ ] Galerie clients avec upload de designs
-- [ ] Calculateur de devis interactif
-- [ ] Blog / Actualités textile
-- [ ] Multi-langue (FR/EN)
-- [ ] Chat en direct (Tawk.to, Crisp)
-- [ ] Newsletter
-- [ ] Intégration paiement en ligne
-- [ ] Area développée PWA
-- [ ] A/B testing des CTA
+❌ **Non portable** :
+- Le design CSS de ce thème
+- Les fichiers PHP du thème
 
 ## Support
 
-Pour toute question sur ce template, consultez la documentation ou contactez le développeur.
+Pour toute question, consultez la documentation WordPress ou contactez le développeur.

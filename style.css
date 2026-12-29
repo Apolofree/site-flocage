@@ -1,0 +1,20 @@
+/*
+Theme Name: Atelier Textile Premium
+Theme URI: https://github.com/Apolofree/site-flocage
+Author: Apolofree
+Author URI: https://github.com/Apolofree
+Description: Thème WordPress premium pour activité de flocage personnalisé et impression DTF. Design élégant, responsive et optimisé SEO.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: atelier-textile
+Tags: custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+This theme is a WordPress conversion of a static HTML/CSS/JS site.
+*/
+
+/* =====================================================
+   THEME STYLES
+   Le CSS principal est chargé via functions.php
+   Ce fichier contient uniquement le header du thème
+   ===================================================== */
